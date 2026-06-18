@@ -31,7 +31,7 @@
   <script>
     // Forward the OAuth params (code, state, realmId) to the app's local listener.
     var qs = window.location.search || "";
-    var target = "http://localhost:8000/callback" + qs;
+    var target = "http://localhost:8137/callback" + qs;
     document.getElementById("fwd").href = target;
     document.getElementById("full").value = window.location.href;
     // Auto-forward shortly after load.
